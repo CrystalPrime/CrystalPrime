@@ -50,18 +50,6 @@ I build LLM-powered systems, multi-agent architectures, and end-to-end ML pipeli
 > LangGraph multi-agent system with a Supervisor pattern routing across 4 specialist agents. Real-time stock data, interactive Plotly charts, RAG over financial documents, and live news search.  
 > `LangGraph` `LangChain` `Groq` `FAISS` `yfinance` `Plotly` `Streamlit`
 
-### 🎙️ [ScribeAI](https://github.com/CrystalPrime/ScribeAI) — Speech-to-Text Note Taker
-> A voice note application powered by Whisper STT and an open-source LLM — transcribe your voice, get an instant AI-generated summary, and manage your notes.
-> `Whisper` `LangChain` `HuggingFace` `Gradio`
-
-### 📚 [Book Agent](https://github.com/CrystalPrime/book-agent) — Conversational RAG over PDFs
-> Drop any PDF in a folder — each document becomes a dedicated FAISS-indexed tool. The agent picks the right source and answers with page-level citations.  
-> `LangChain` `LangGraph` `FAISS` `HuggingFace Embeddings` `Groq`
-
-### 📋 [Daily Briefing](https://github.com/CrystalPrime/daily-briefing) — Personal AI Assistant
-> LangGraph ReAct agent connected to Gmail & Google Calendar. One-click daily briefing, email replies in your own writing style, live mail notifications, and Google OAuth landing page.  
-> `LangChain` `LangGraph` `Ollama` `Gmail API` `Google Calendar API` `FastAPI` `Google OAuth`
-
 ---
 
 ## 💼 Experience Highlights
